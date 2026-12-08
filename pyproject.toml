@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ad-slot-offer-groups"
+description = "Group media offers by exact slot profile and retain original quotes"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+ad-slot-offer-groups = "ad_slot_offer_groups:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["ad_slot_offer_groups"]
